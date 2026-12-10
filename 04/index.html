@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>04 GROW — The Rhythm of Nature</title>
+
+    <link rel="stylesheet" href="../home/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="breathe-page grow-page">
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+        <a href="../home/index.html" class="brand">
+            HUMAN × NATURE
+        </a>
+
+        <nav class="top-nav">
+            <a href="../live/index.html">LIVE EXPERIENCE</a>
+            <a href="../shop/index.html">SHOP</a>
+        </nav>
+    </header>
+
+    <nav class="chapter-nav">
+
+        <a href="../home/index.html">
+            <span class="chapter-name">INTRO</span>
+            <span class="chapter-number">00</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../01/index.html">
+            <span class="chapter-name">BREATHE</span>
+            <span class="chapter-number">01</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../02/index.html">
+            <span class="chapter-name">VIBRATE</span>
+            <span class="chapter-number">02</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../03/index.html">
+            <span class="chapter-name">PULSE</span>
+            <span class="chapter-number">03</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../04/index.html" class="active" aria-current="page">
+            <span class="chapter-name">GROW</span>
+            <span class="chapter-number">04</span>
+            <span class="nav-line"></span>
+        </a>
+
+    </nav>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero breathe-hero grow-hero" id="intro">
+
+            <video
+                class="background-video grow-hero-video"
+                id="hero-video"
+                src="image/v4.1.mp4"
+                muted
+                loop
+                playsinline
+                preload="metadata">
+            </video>
+
+            <div class="video-overlay"></div>
+
+        </section>
+
+
+        <!-- ARRIVAL -->
+
+        <section class="meditation-section arrival" id="arrival">
+
+            <div class="meditation-inner">
+
+                <span class="meditation-index">04 GROW</span>
+
+                <h1>HUMAN × PLANTS</h1>
+
+                <h2>WHEN WAS THE LAST TIME YOU NOTICED GROWTH?</h2>
+
+                <p>
+                    Plants and the human body continually adapt,
+                    regenerate, and change.
+                </p>
+
+                <p>
+                    Take a moment to notice the quiet changes
+                    that happen over time.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PREPARATION -->
+
+        <section class="meditation-section preparation" id="preparation">
+
+            <div class="meditation-inner">
+
+                <div class="soundscape-heading">
+
+                    <span class="meditation-index">
+                        PREPARATION
+                    </span>
+
+                    <h2>CREATE YOUR OWN SOUNDSCAPE.</h2>
+
+                    <p>
+                        Blend the sounds of nature and your body.
+                    </p>
+
+                </div>
+
+
+                <div class="sound-mixer">
+
+                    <!-- SOUNDTRACK -->
+
+                    <div class="sound-layer">
+
+                        <div class="sound-image soundtrack-image">
+                            <img
+                                src="image/soundtrack.jpg"
+                                alt="Soundtrack"
+                                loading="lazy"
+                                decoding="async">
+                        </div>
+
+                        <div class="sound-label">
+                            <label for="music-volume">SOUNDTRACK</label>
+                            <span id="music-value">0%</span>
+                        </div>
+
+                        <input
+                            id="music-volume"
+                            type="range"
+                            min="0"
+                            max="100"
+                            value="0">
+
+                    </div>
+
+
+                    <!-- FOREST -->
+
+                    <div class="sound-layer">
+
+                        <div class="sound-image">
+                            <img
+                                src="image/forest.jpg"
+                                alt="Forest"
+                                loading="lazy"
+                                decoding="async">
+                        </div>
+
+                        <div class="sound-label">
+                            <label for="wind-volume">FOREST</label>
+                            <span id="wind-value">50%</span>
+                        </div>
+
+                        <input
+                            id="wind-volume"
+                            type="range"
+                            min="0"
+                            max="100"
+                            value="50">
+
+                    </div>
+
+
+                    <!-- HUMAN BREATH -->
+
+                    <div class="sound-layer">
+
+                        <div class="sound-image">
+                            <img
+                                src="image/human.jpg"
+                                alt="Human breath"
+                                loading="lazy"
+                                decoding="async">
+                        </div>
+
+                        <div class="sound-label">
+                            <label for="breath-volume">HUMAN BREATH</label>
+                            <span id="breath-value">30%</span>
+                        </div>
+
+                        <input
+                            id="breath-volume"
+                            type="range"
+                            min="0"
+                            max="100"
+                            value="30">
+
+                    </div>
+
+                </div>
+
+
+                <div class="sound-actions">
+
+                    <button
+                        id="mix-toggle"
+                        type="button"
+                        aria-label="Play soundscape"
+                        aria-pressed="false">
+
+                        ▶ PLAY SOUNDSCAPE
+
+                    </button>
+
+                    <button id="reset-mix" type="button">
+                        RESET
+                    </button>
+
+                </div>
+
+                <span id="mix-error" role="status" hidden></span>
+
+            </div>
+
+        </section>
+
+
+        <!-- MEDITATION -->
+
+        <section
+            class="meditation-section breathing grow-visual"
+            id="grow-experience">
+
+            <div class="meditation-inner">
+
+                <span class="meditation-index">MEDITATION</span>
+
+                <h2>NOTICE THE RHYTHM OF GROWTH.</h2>
+
+                <p>
+                    Press and hold the images to reveal gradual growth.
+                </p>
+
+
+                <!-- GROWTH INTERACTION -->
+
+                <div
+                    class="grow-interaction"
+                    id="grow-interaction"
+                    role="button"
+                    tabindex="0"
+                    aria-label="Press and hold to grow."
+                    aria-describedby="grow-instruction">
+
+                    <div class="grow-composition">
+
+                        <figure class="grow-photo grow-photo-one">
+
+                            <img
+                                src="image/04_1.webp"
+                                alt="Plant growth visual study"
+                                decoding="async"
+                                draggable="false">
+
+                        </figure>
+
+                        <figure class="grow-photo grow-photo-two">
+
+                            <img
+                                src="image/04_2.webp"
+                                alt="Human growth visual study"
+                                decoding="async"
+                                draggable="false">
+
+                        </figure>
+
+                    </div>
+
+
+                    <svg
+                        class="grow-branches"
+                        id="grow-branches"
+                        viewBox="0 0 1000 600"
+                        preserveAspectRatio="none"
+                        aria-hidden="true">
+
+                    </svg>
+
+                </div>
+
+
+                <!-- INTERACTION INSTRUCTIONS -->
+
+                <div class="grow-instructions">
+
+                    <span id="grow-status" aria-live="polite">
+                        GROW
+                    </span>
+
+                    <div class="grow-meter">
+                        <div class="grow-meter-fill"></div>
+                    </div>
+
+                    <p id="grow-instruction">
+                        PRESS AND HOLD TO GROW.
+                    </p>
+
+                    <button id="grow-reset" type="button">
+                        RESET
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REFLECTION -->
+
+        <section class="meditation-section reflection" id="reflection">
+
+            <div class="meditation-inner">
+
+                <span class="meditation-index">
+                    04 REFLECTION
+                </span>
+
+                <h2>
+                    EVEN IN STILLNESS, LIFE CONTINUES TO GROW.
+                </h2>
+
+                <p>
+                    Growth connects your body to the living world
+                    through time and renewal.
+                </p>
+
+                <a href="../home/index.html" class="meditation-link">
+                    INTRO
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer id="page-footer">
+
+        <span>THE RHYTHM OF NATURE</span>
+
+        <span>DESIGNED BY SEJIN SONG © 2026</span>
+
+        <a href="#intro">BACK TO TOP</a>
+
+    </footer>
+
+
+    <!-- GLOBAL MUSIC PLAYER -->
+
+    <div class="audio-player" id="global-player">
+
+        <div class="track-info">
+
+            <p>04 GROW</p>
+
+            <span>Green — Hiroshi Yoshimura</span>
+
+        </div>
+
+        <div class="audio-controls">
+
+            <button
+                id="play-btn"
+                type="button"
+                aria-label="Play music">
+
+                ▶
+
+            </button>
+
+            <span id="current-time">0:00</span>
+
+            <input
+                id="progress"
+                type="range"
+                min="0"
+                max="100"
+                step="0.1"
+                value="0"
+                aria-label="Music playback position">
+
+            <span id="duration">0:00</span>
+
+        </div>
+
+    </div>
+
+
+   <!-- AUDIO FILES -->
+
+<audio
+    id="audio"
+    src="image/04.mp3"
+    preload="metadata"
+    loop>
+</audio>
+
+<audio
+    id="mix-music"
+    src="image/04.mp3"
+    preload="none"
+    loop>
+</audio>
+
+<audio
+    id="wind-sound"
+    src="image/4.1.wav"
+    preload="none"
+    loop>
+</audio>
+
+<audio
+    id="breath-sound"
+    src="image/4.2.wav"
+    preload="none"
+    loop>
+</audio>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

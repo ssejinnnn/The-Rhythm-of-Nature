@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>01 BREATHE — The Rhythm of Nature</title>
+
+    <link rel="stylesheet" href="../home/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="breathe-page">
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+
+        <a href="../home/index.html" class="brand">
+            HUMAN × NATURE
+        </a>
+
+        <nav class="top-nav">
+            <a href="../live/index.html">LIVE EXPERIENCE</a>
+            <a href="../shop/index.html">SHOP</a>
+        </nav>
+
+    </header>
+
+    <nav class="chapter-nav">
+
+        <a href="../home/index.html">
+            <span class="chapter-name">INTRO</span>
+            <span class="chapter-number">00</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../01/index.html" class="active" aria-current="page">
+            <span class="chapter-name">BREATHE</span>
+            <span class="chapter-number">01</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../02/index.html">
+            <span class="chapter-name">VIBRATE</span>
+            <span class="chapter-number">02</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../03/index.html">
+            <span class="chapter-name">PULSE</span>
+            <span class="chapter-number">03</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../04/index.html">
+            <span class="chapter-name">GROW</span>
+            <span class="chapter-number">04</span>
+            <span class="nav-line"></span>
+        </a>
+
+    </nav>
+
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero breathe-hero" id="intro">
+
+            <video
+                class="background-video"
+                id="hero-video"
+                src="image/v1.1.mp4"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata">
+            </video>
+
+            <div class="video-overlay"></div>
+
+        </section>
+
+
+        <!-- ARRIVAL -->
+
+        <section class="meditation-section arrival" id="arrival">
+
+            <div class="meditation-inner">
+
+                <span class="meditation-index">01 BREATHE</span>
+
+                <h1>HUMAN × WIND</h1>
+
+                <h2>
+                    When was the last time you<br>
+                    noticed your own breath?
+                </h2>
+
+                <p>
+                    Air moves through your body just as
+                    wind moves through the natural world.
+                    Every breath connects you to the
+                    atmosphere around you.
+                </p>
+
+                <p>
+                    Before you begin, take a moment
+                    to become aware of this movement.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PREPARATION / SOUNDSCAPE -->
+
+        <section class="meditation-section preparation"
+                 id="preparation">
+
+            <div class="meditation-inner">
+
+                <div class="soundscape-heading">
+
+                    <span class="meditation-index">
+                        PREPARATION
+                    </span>
+
+                    <h2>Create your own soundscape.</h2>
+
+                    <p>
+                        Blend the sounds of nature and your body.
+                    </p>
+
+                </div>
+
+
+                <div class="sound-mixer">
+
+                    <!-- SOUNDTRACK -->
+
+                    <div class="sound-layer">
+
+                        <div class="sound-image soundtrack-image">
+
+                            <img
+                                src="image/soundtrack.png"
+                                alt="Soundtrack"
+                                loading="lazy"
+                                decoding="async">
+
+                        </div>
+
+                        <div class="sound-label">
+
+                            <label for="music-volume">
+                                SOUNDTRACK
+                            </label>
+
+                            <span id="music-value">0%</span>
+
+                        </div>
+
+                        <input
+                            id="music-volume"
+                            type="range"
+                            min="0"
+                            max="100"
+                            value="0">
+
+                    </div>
+
+
+                    <!-- WIND -->
+
+                    <div class="sound-layer">
+
+                        <div class="sound-image">
+
+                            <img
+                                src="image/wind.png"
+                                alt="Wind"
+                                loading="lazy"
+                                decoding="async">
+
+                        </div>
+
+                        <div class="sound-label">
+
+                            <label for="wind-volume">
+                                WIND
+                            </label>
+
+                            <span id="wind-value">50%</span>
+
+                        </div>
+
+                        <input
+                            id="wind-volume"
+                            type="range"
+                            min="0"
+                            max="100"
+                            value="50">
+
+                    </div>
+
+
+                    <!-- HUMAN BREATH -->
+
+                    <div class="sound-layer">
+
+                        <div class="sound-image">
+
+                            <img
+                                src="image/breath.png"
+                                alt="Human breath"
+                                loading="lazy"
+                                decoding="async">
+
+                        </div>
+
+                        <div class="sound-label">
+
+                            <label for="breath-volume">
+                                HUMAN BREATH
+                            </label>
+
+                            <span id="breath-value">30%</span>
+
+                        </div>
+
+                        <input
+                            id="breath-volume"
+                            type="range"
+                            min="0"
+                            max="100"
+                            value="30">
+
+                    </div>
+
+                </div>
+
+
+                <div class="sound-actions">
+
+                    <button
+                        id="mix-toggle"
+                        type="button"
+                        aria-label="Play soundscape"
+                        aria-pressed="false">
+
+                     ▶ PLAY 
+
+                    </button>
+
+                    <button id="reset-mix" type="button">
+                        RESET
+                    </button>
+
+                </div>
+
+                <span id="mix-error" role="status" hidden></span>
+
+            </div>
+
+        </section>
+
+
+        <!-- MEDITATION -->
+
+        <section class="meditation-section breathing"
+                 id="breath-experience">
+
+            <div class="meditation-inner">
+
+                <span class="meditation-index">
+                    MEDITATION
+                </span>
+
+                <h2>Find your own rhythm.</h2>
+
+                <p>
+                    Take five natural breaths.
+                    Let the images move with you.
+                </p>
+
+
+                <div class="breath-progress">
+
+                    <div class="breath-dots"
+                         id="breath-dots"
+                         aria-hidden="true">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                    </div>
+
+                    <p id="breath-count" aria-live="polite">
+                        00 / 05 BREATHS
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="breath-interaction"
+                    id="breath-interaction"
+                    type="button"
+                    aria-label="Press and hold as you inhale. Release as you exhale.">
+
+                    <span class="wind-photo wind-photo-one">
+
+                        <img
+                            src="image/01_1.png"
+                            alt="A visual interpretation of wind"
+                            loading="lazy"
+                            decoding="async"
+                            draggable="false">
+
+                    </span>
+
+                    <span class="wind-photo wind-photo-two">
+
+                        <img
+                            src="image/01_2.png"
+                            alt="A visual interpretation of breath"
+                            loading="lazy"
+                            decoding="async"
+                            draggable="false">
+
+                    </span>
+
+                </button>
+
+
+                <div class="breath-instructions">
+
+                    <p id="breath-status">BREATHE</p>
+
+                    <div class="breath-meter">
+                        <span></span>
+                    </div>
+
+                    <p id="breath-instruction">
+                        PRESS AND HOLD THE IMAGES TO INHALE.<br>
+                        RELEASE TO EXHALE.
+                    </p>
+
+                </div>
+
+
+                <!-- SESSION RESULT -->
+
+                <div class="breath-result"
+                     id="breath-result"
+                     aria-live="polite"
+                     hidden>
+
+                    <span class="meditation-index">
+                        SESSION COMPLETE
+                    </span>
+
+                    <h3>Five breaths. One shared rhythm.</h3>
+
+                    <div class="result-details">
+
+                        <div>
+                            <span>05</span>
+                            <small>BREATH CYCLES</small>
+                        </div>
+
+                        <div>
+                            <span id="result-time">0s</span>
+                            <small>TIME SPENT</small>
+                        </div>
+
+                    </div>
+
+                    <p>
+                        You have taken a moment to experience
+                        the movement of air within and around you.
+                    </p>
+
+                    <div class="result-actions">
+
+                        <button id="restart-breath" type="button">
+                            REPEAT
+                        </button>
+
+                        <a href="#reflection">
+                            CONTINUE ↓
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REFLECTION -->
+
+        <section class="meditation-section reflection"
+                 id="reflection">
+
+            <div class="meditation-inner">
+
+                <span class="meditation-index">
+                    01 REFLECTION
+                </span>
+
+                <h2>
+                    The air within you<br>
+                    is the air around you.
+                </h2>
+
+                <p>
+                    Every breath is a reminder that
+                    your body is part of the natural world.
+                </p>
+
+                <a href="../02/index.html"
+                   class="meditation-link">
+
+                   02 VIBRATE
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer id="page-footer">
+
+        <span>THE RHYTHM OF NATURE</span>
+
+        <span>DESIGNED BY SEJIN SONG © 2026</span>
+
+        <a href="#intro">BACK TO TOP </a>
+
+    </footer>
+
+
+    <!-- GLOBAL MUSIC PLAYER -->
+
+    <div class="audio-player" id="global-player">
+
+        <div class="track-info">
+
+            <p>01 BREATHE</p>
+
+            <span>
+                Excavation (Part 1) — The Haxan Cloak
+            </span>
+
+        </div>
+
+        <div class="audio-controls">
+
+            <button
+                id="play-btn"
+                type="button"
+                aria-label="Play music">
+
+                ▶
+
+            </button>
+
+            <span id="current-time">0:00</span>
+
+            <input
+                id="progress"
+                type="range"
+                min="0"
+                max="100"
+                step="0.1"
+                value="0"
+                aria-label="Music playback position">
+
+            <span id="duration">0:00</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- AUDIO FILES -->
+
+    <audio
+        id="audio"
+        src="image/01.mp3"
+        preload="metadata"
+        loop>
+    </audio>
+
+    <audio
+        id="mix-music"
+        src="image/01.mp3"
+        preload="none"
+        loop>
+    </audio>
+
+    <audio
+        id="wind-sound"
+        src="image/1.1.wav"
+        preload="none"
+        loop>
+    </audio>
+
+    <audio
+        id="breath-sound"
+        src="image/1.2.wav"
+        preload="none"
+        loop>
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

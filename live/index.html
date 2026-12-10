@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>LIVE EXPERIENCE — The Rhythm of Nature</title>
+
+    <link rel="stylesheet" href="../home/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="live-page">
+
+    <header class="header">
+
+        <a class="brand" href="../home/index.html">
+            HUMAN × NATURE
+        </a>
+
+        <nav class="top-nav">
+            <a href="../live/index.html" aria-current="page">
+                LIVE EXPERIENCE
+            </a>
+            <a href="../shop/index.html">SHOP</a>
+        </nav>
+
+    </header>
+
+
+    <nav class="chapter-nav">
+
+        <a href="../home/index.html">
+            <span class="chapter-name">INTRO</span>
+            <span class="chapter-number">00</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../01/index.html">
+            <span class="chapter-name">BREATHE</span>
+            <span class="chapter-number">01</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../02/index.html">
+            <span class="chapter-name">VIBRATE</span>
+            <span class="chapter-number">02</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../03/index.html">
+            <span class="chapter-name">PULSE</span>
+            <span class="chapter-number">03</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../04/index.html">
+            <span class="chapter-name">GROW</span>
+            <span class="chapter-number">04</span>
+            <span class="nav-line"></span>
+        </a>
+
+    </nav>
+
+
+    <main class="live-main" id="top">
+
+        <!-- Introduction -->
+
+        <section class="live-intro">
+
+            <span class="live-kicker">
+                THE RHYTHM OF NATURE / 2026
+            </span>
+
+            <h1>LIVE EXPERIENCE</h1>
+
+            <p>Live sound. Visual projections. Shared rhythms.</p>
+
+            <div class="poster-grid">
+
+                <figure class="poster">
+                    <img
+                        src="image/poster-1.png"
+                        alt="Botanical live performance poster"
+                        width="992"
+                        height="1488"
+                        decoding="async">
+                </figure>
+
+                <figure class="poster">
+                    <img
+                        src="image/poster-2.webp"
+                        alt="Live performance poster with projected natural imagery"
+                        width="992"
+                        height="1488"
+                        decoding="async">
+                </figure>
+
+            </div>
+
+            <div class="event-strip">
+
+                <div>
+                    DECEMBER 19, 2026<br>
+                    7–9 PM
+                </div>
+
+                <div>
+                    THE SHED<br>
+                    545 W 30TH ST, NEW YORK
+                </div>
+
+                <a class="live-link" href="#tickets">
+                    GET TICKETS
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- About -->
+
+        <section class="live-section">
+
+            <span class="live-kicker">
+                ABOUT THE EXPERIENCE
+            </span>
+
+            <h2>
+                WE INHABIT NATURE.<br>
+                NATURE INHABITS US.
+            </h2>
+
+            <p>
+                An immersive audiovisual performance exploring
+                the shared rhythms of the human body and the
+                natural world through sound, movement,
+                and visual expression.
+            </p>
+
+        </section>
+
+
+        <!-- Program -->
+
+        <section class="live-section">
+
+            <span class="live-kicker">THE PROGRAM</span>
+
+            <h2>FOUR RHYTHMS.</h2>
+
+            <div class="program">
+
+                <div>
+                    <span>01</span>
+                    <strong>BREATHE</strong>
+                    <span>HUMAN × WIND</span>
+                </div>
+
+                <div>
+                    <span>02</span>
+                    <strong>VIBRATE</strong>
+                    <span>HUMAN × INSECTS</span>
+                </div>
+
+                <div>
+                    <span>03</span>
+                    <strong>PULSE</strong>
+                    <span>HUMAN × WATER</span>
+                </div>
+
+                <div>
+                    <span>04</span>
+                    <strong>GROW</strong>
+                    <span>HUMAN × PLANTS</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Tickets -->
+
+        <section class="live-section" id="tickets">
+
+            <span class="live-kicker">ADMISSION</span>
+
+            <h2>GET TICKETS.</h2>
+
+            <p>December 19, 2026 / 7–9 PM / The Shed</p>
+
+            <form id="ticket-form">
+
+                <fieldset>
+
+                    <legend>SELECT TICKET</legend>
+
+                    <label class="ticket-option">
+
+                        <input
+                            type="radio"
+                            name="ticket"
+                            value="35"
+                            checked>
+
+                        <span>GENERAL ADMISSION</span>
+                        <span>$35</span>
+
+                    </label>
+
+                    <label class="ticket-option">
+
+                        <input
+                            type="radio"
+                            name="ticket"
+                            value="20">
+
+                        <span>STUDENT ADMISSION</span>
+                        <span>$20</span>
+
+                    </label>
+
+                </fieldset>
+
+
+                <div class="quantity-row">
+
+                    <span>QUANTITY</span>
+
+                    <div class="quantity">
+
+                        <button
+                            type="button"
+                            id="minus"
+                            aria-label="Decrease quantity">
+                            −
+                        </button>
+
+                        <output id="quantity">1</output>
+
+                        <button
+                            type="button"
+                            id="plus"
+                            aria-label="Increase quantity">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="total-row">
+
+                    <span>TOTAL</span>
+
+                    <output id="total">$35.00</output>
+
+                </div>
+
+
+                <button class="ticket-submit" type="submit">
+                    RESERVE TICKETS ↗
+                </button>
+
+                <p id="ticket-result" role="status" hidden></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <span>THE RHYTHM OF NATURE</span>
+
+        <span>DESIGNED BY SEJIN SONG © 2026</span>
+
+        <a href="#top">BACK TO TOP</a>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

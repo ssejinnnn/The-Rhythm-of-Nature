@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>02 — VIBRATE | Human × Nature</title>
+
+    <link rel="stylesheet" href="../home/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="breathe-page">
+
+    <header class="header">
+
+        <a href="../home/index.html" class="brand">
+            HUMAN × NATURE
+        </a>
+
+        <nav class="top-nav">
+            <a href="../live/index.html">LIVE EXPERIENCE</a>
+            <a href="../shop/index.html">SHOP</a>
+        </nav>
+
+    </header>
+
+    <nav class="chapter-nav">
+
+        <a href="../home/index.html">
+            <span class="chapter-name">INTRO</span>
+            <span class="chapter-number">00</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../01/index.html">
+            <span class="chapter-name">BREATHE</span>
+            <span class="chapter-number">01</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../02/index.html"
+           class="active"
+           aria-current="page">
+            <span class="chapter-name">VIBRATE</span>
+            <span class="chapter-number">02</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../03/index.html">
+            <span class="chapter-name">PULSE</span>
+            <span class="chapter-number">03</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../04/index.html">
+            <span class="chapter-name">GROW</span>
+            <span class="chapter-number">04</span>
+            <span class="nav-line"></span>
+        </a>
+
+    </nav>
+
+<main>
+<section class="hero breathe-hero" id="intro"><video class="background-video" muted loop playsinline preload="metadata" src="image/v2.1.mp4"></video><div class="video-overlay"></div></section>
+<div class="chapter-body">
+<section class="meditation-section arrival" id="chapter-content"><div class="meditation-inner"><span class="meditation-index">02 VIBRATE</span><h1>HUMAN × INSECTS</h1><h2>WHEN WAS THE LAST TIME YOU NOTICED A VIBRATION?</h2><p>Insects generate vibrations through the movement of their wings and bodies. Humans experience vibrations through sound, voice, and physical sensation.</p><p>Listen to the small movements around you. Notice how they become part of a larger rhythm.</p></div></section>
+<section class="meditation-section preparation"
+                 id="preparation">
+
+            <div class="meditation-inner">
+
+                <div class="soundscape-heading">
+
+                    <span class="meditation-index">
+                        PREPARATION
+                    </span>
+
+                    <h2>Create your own soundscape.</h2>
+
+                    <p>
+                        Blend the sounds of nature and your body.
+                    </p>
+
+                </div>
+
+
+                <div class="sound-mixer">
+
+                    <!-- SOUNDTRACK -->
+
+                    <div class="sound-layer">
+
+                        <div class="sound-image soundtrack-image">
+
+                            <img
+                                src="image/soundtrack.jpg"
+                                alt="Soundtrack"
+                                loading="lazy"
+                                decoding="async">
+
+                        </div>
+
+                        <div class="sound-label">
+
+                            <label for="music-volume">
+                                SOUNDTRACK
+                            </label>
+
+                            <span id="music-value">0%</span>
+
+                        </div>
+
+                        <input
+                            id="music-volume"
+                            type="range"
+                            min="0"
+                            max="100"
+                            value="0">
+
+                    </div>
+
+
+                    <!-- INSECTS -->
+
+                    <div class="sound-layer">
+
+                        <div class="sound-image">
+
+                            <img
+                                src="image/insect.jpg"
+                                alt="Insects"
+                                loading="lazy"
+                                decoding="async">
+
+                        </div>
+
+                        <div class="sound-label">
+
+                            <label for="wind-volume">
+                                INSECTS
+                            </label>
+
+                            <span id="wind-value">50%</span>
+
+                        </div>
+
+                        <input
+                            id="wind-volume"
+                            type="range"
+                            min="0"
+                            max="100"
+                            value="50">
+
+                    </div>
+
+
+                    <!-- HUMAN HUMMING -->
+
+                    <div class="sound-layer">
+
+                        <div class="sound-image">
+
+                            <img
+                                src="image/humming.jpg"
+                                alt="Human humming"
+                                loading="lazy"
+                                decoding="async">
+
+                        </div>
+
+                        <div class="sound-label">
+
+                            <label for="breath-volume">
+                                HUMAN HUMMING
+                            </label>
+
+                            <span id="breath-value">30%</span>
+
+                        </div>
+
+                        <input
+                            id="breath-volume"
+                            type="range"
+                            min="0"
+                            max="100"
+                            value="30">
+
+                    </div>
+
+                </div>
+
+
+                <div class="sound-actions">
+
+                    <button
+                        id="mix-toggle"
+                        type="button"
+                        aria-label="Play soundscape"
+                        aria-pressed="false">
+
+                        ▶ PLAY 
+
+                    </button>
+
+                    <button id="reset-mix" type="button">
+                        RESET
+                    </button>
+
+                </div>
+
+                <span id="mix-error" role="status" hidden></span>
+
+            </div>
+
+        </section>
+<section class="meditation-section breathing wind-visual" id="breath-experience"><div class="meditation-inner"><span class="meditation-index">MEDITATION</span><h2>FEEL THE FREQUENCY.</h2><p>Press and hold the images to amplify their movement.</p>            <div class="breath-interaction"
+                 id="breath-interaction"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Press and hold to vibrate."
+                 aria-describedby="breath-instruction">
+
+                <div class="wind-photo-composition">
+
+                    <figure class="wind-photo wind-photo-one">
+
+                        <img src="image/02_1.webp"
+                             alt="Insect visual study 01"
+                             decoding="async"
+                             loading="lazy"
+                             draggable="false">
+
+                    </figure>
+
+                    <figure class="wind-photo wind-photo-two">
+
+                        <img src="image/02_2.webp"
+                             alt="Insect visual study 02"
+                             decoding="async"
+                             loading="lazy"
+                             draggable="false">
+
+                    </figure>
+
+                </div>
+
+            </div>
+
+            <div class="breath-instructions">
+
+                <span id="breath-status"
+                      aria-live="polite">
+                    VIBRATE
+                </span>
+
+                <div class="breath-meter">
+                    <div class="breath-meter-fill"></div>
+                </div>
+
+                <p id="breath-instruction">PRESS AND HOLD TO REVEAL FREQUENCY.<br>RELEASE TO REST.</p>
+
+            </div>
+
+</div></section>
+<section class="meditation-section reflection"><div class="meditation-inner"><span class="meditation-index">02 REFLECTION</span><h2>EVEN IN STILLNESS,<br>THERE IS MOVEMENT.</h2><p>From the wings of an insect to the sound of your own voice, vibration connects the human body to the living world.</p><a class="meditation-link" href="../03/index.html">03 PULSE </a></div></section></div></main>
+<footer id="page-footer"><span>THE RHYTHM OF NATURE</span><span>DESIGNED BY SEJIN SONG © 2026</span><a href="#intro">BACK TO TOP</a></footer>
+            <div class="audio-player">
+
+                <div class="track-info">
+                    <p>02 VIBRATE</p>
+                    <span>Kingdom of Frogs — Yosi Horikawa</span>
+                </div>
+
+                <div class="audio-controls">
+
+                    <button id="play-btn"
+                            type="button"
+                            aria-label="Play audio">
+                        ▶
+                    </button>
+
+                    <span id="current-time">0:00</span>
+
+                    <input id="progress"
+                           type="range"
+                           min="0"
+                           max="100"
+                           value="0"
+                           step="0.1"
+                           aria-label="Audio progress">
+
+                    <span id="duration">0:00</span>
+
+                </div>
+
+                <audio id="audio"
+                       src="image/02.mp3"
+                       preload="metadata"
+                       loop>
+                </audio>
+
+            </div>
+
+<audio id="mix-music" src="image/02.mp3" preload="none" loop></audio>
+<audio id="wind-sound" src="image/2.1.mp3" preload="none" loop></audio>
+<audio id="breath-sound" src="image/2.2.mp3" preload="none" loop></audio>
+<script src="script.js"></script></body></html>

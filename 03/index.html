@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>03 PULSE — The Rhythm of Nature</title>
+
+    <link rel="stylesheet" href="../home/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="breathe-page pulse-page">
+
+    <!-- Navigation -->
+
+    <header class="header">
+
+        <a class="brand" href="../home/index.html">
+            HUMAN × NATURE
+        </a>
+
+        <nav class="top-nav">
+            <a href="../live/index.html">LIVE EXPERIENCE</a>
+            <a href="../shop/index.html">SHOP</a>
+        </nav>
+
+    </header>
+
+    <nav class="chapter-nav">
+
+        <a href="../home/index.html">
+            <span class="chapter-name">INTRO</span>
+            <span class="chapter-number">00</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../01/index.html">
+            <span class="chapter-name">BREATHE</span>
+            <span class="chapter-number">01</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../02/index.html">
+            <span class="chapter-name">VIBRATE</span>
+            <span class="chapter-number">02</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../03/index.html" class="active" aria-current="page">
+            <span class="chapter-name">PULSE</span>
+            <span class="chapter-number">03</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../04/index.html">
+            <span class="chapter-name">GROW</span>
+            <span class="chapter-number">04</span>
+            <span class="nav-line"></span>
+        </a>
+
+    </nav>
+
+
+    <main>
+
+        <!-- Hero -->
+
+        <section class="hero breathe-hero pulse-hero" id="intro">
+
+            <video
+                class="background-video pulse-hero-video"
+                id="hero-video"
+                src="image/v3.1.mp4"
+                muted
+                loop
+                playsinline
+                preload="metadata">
+            </video>
+
+            <div class="video-overlay"></div>
+
+        </section>
+
+
+        <!-- Arrival -->
+
+        <section class="meditation-section arrival" id="arrival">
+
+            <div class="meditation-inner">
+
+                <span class="meditation-index">03 PULSE</span>
+
+                <h1>HUMAN × WATER</h1>
+
+                <h2>WHEN WAS THE LAST TIME YOU NOTICED YOUR HEARTBEAT?</h2>
+
+                <p>
+                    Water flows through the natural world
+                    as blood circulates through your body.
+                </p>
+
+                <p>
+                    Take a moment to notice the rhythm within you.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Preparation -->
+
+        <section class="meditation-section preparation" id="preparation">
+
+            <div class="meditation-inner">
+
+                <div class="soundscape-heading">
+
+                    <span class="meditation-index">PREPARATION</span>
+
+                    <h2>Create your own soundscape.</h2>
+
+                    <p>Blend the sounds of nature and your body.</p>
+
+                </div>
+
+
+                <div class="sound-mixer">
+
+                    <!-- Soundtrack -->
+
+                    <div class="sound-layer">
+
+                        <div class="sound-image soundtrack-image">
+
+                            <img
+                                src="image/soundtrack.jpg"
+                                alt="Soundtrack"
+                                loading="lazy"
+                                decoding="async">
+
+                        </div>
+
+                        <div class="sound-label">
+                            <label for="music-volume">SOUNDTRACK</label>
+                            <span id="music-value">0%</span>
+                        </div>
+
+                        <input
+                            id="music-volume"
+                            type="range"
+                            min="0"
+                            max="100"
+                            value="0">
+
+                    </div>
+
+
+                    <!-- Water -->
+
+                    <div class="sound-layer">
+
+                        <div class="sound-image">
+
+                            <img
+                                src="image/water.jpg"
+                                alt="Water"
+                                loading="lazy"
+                                decoding="async">
+
+                        </div>
+
+                        <div class="sound-label">
+                            <label for="wind-volume">WATER</label>
+                            <span id="wind-value">50%</span>
+                        </div>
+
+                        <input
+                            id="wind-volume"
+                            type="range"
+                            min="0"
+                            max="100"
+                            value="50">
+
+                    </div>
+
+
+                    <!-- Heartbeat -->
+
+                    <div class="sound-layer">
+
+                        <div class="sound-image">
+
+                            <img
+                                src="image/heartbeat.jpg"
+                                alt="Human heartbeat"
+                                loading="lazy"
+                                decoding="async">
+
+                        </div>
+
+                        <div class="sound-label">
+                            <label for="breath-volume">HUMAN HEARTBEAT</label>
+                            <span id="breath-value">30%</span>
+                        </div>
+
+                        <input
+                            id="breath-volume"
+                            type="range"
+                            min="0"
+                            max="100"
+                            value="30">
+
+                    </div>
+
+                </div>
+
+
+                <div class="sound-actions">
+
+                    <button
+                        id="mix-toggle"
+                        type="button"
+                        aria-label="Play soundscape"
+                        aria-pressed="false">
+
+                        ▶ PLAY
+
+                    </button>
+
+                    <button id="reset-mix" type="button">
+                        RESET
+                    </button>
+
+                </div>
+
+                <span id="mix-error" role="status" hidden></span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Meditation -->
+
+        <section class="meditation-section breathing" id="pulse-experience">
+
+            <div class="meditation-inner">
+
+                <span class="meditation-index">MEDITATION</span>
+
+                <h2>FEEL YOUR OWN PULSE.</h2>
+
+                <p>
+                    Feel your heartbeat, then tap the images in its rhythm.
+                </p>
+
+
+                <div
+                    class="pulse-interaction"
+                    id="pulse-interaction"
+                    role="button"
+                    tabindex="0"
+                    aria-label="Tap to create a pulse."
+                    aria-describedby="pulse-instruction">
+
+                    <div class="pulse-composition">
+
+                        <figure class="pulse-photo pulse-photo-one">
+
+                            <img
+                                src="image/03_1.webp"
+                                alt="Water visual study"
+                                loading="lazy"
+                                decoding="async"
+                                draggable="false">
+
+                        </figure>
+
+                        <figure class="pulse-photo pulse-photo-two">
+
+                            <img
+                                src="image/03_2.webp"
+                                alt="Human rhythm visual study"
+                                loading="lazy"
+                                decoding="async"
+                                draggable="false">
+
+                        </figure>
+
+                    </div>
+
+                    <div
+                        class="pulse-wave-layer"
+                        aria-hidden="true">
+                    </div>
+
+                </div>
+
+
+                <div class="pulse-instructions">
+
+                    <span id="pulse-status">PULSE</span>
+
+                    <div class="pulse-meter">
+                        <div class="pulse-meter-fill"></div>
+                    </div>
+
+                    <p id="pulse-instruction">
+                        TAP TO CREATE A PULSE.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Reflection -->
+
+        <section class="meditation-section reflection" id="reflection">
+
+            <div class="meditation-inner">
+
+                <span class="meditation-index">03 REFLECTION</span>
+
+                <h2>LIFE MOVES IN CYCLES.</h2>
+
+                <p>
+                    The movement of water and the pulse within you
+                    share a continuous rhythm.
+                </p>
+
+                <a href="../04/index.html" class="meditation-link">
+                    04 GROW 
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer id="page-footer">
+
+        <span>THE RHYTHM OF NATURE</span>
+
+        <span>DESIGNED BY SEJIN SONG © 2026</span>
+
+        <a href="#intro">BACK TO TOP</a>
+
+    </footer>
+
+
+    <!-- Music player -->
+
+    <div class="audio-player" id="global-player">
+
+        <div class="track-info">
+
+            <p>03 PULSE</p>
+
+            <span>Water — Hiroshi Yoshimura</span>
+
+        </div>
+
+        <div class="audio-controls">
+
+            <button
+                id="play-btn"
+                type="button"
+                aria-label="Play music">
+
+                ▶
+
+            </button>
+
+            <span id="current-time">0:00</span>
+
+            <input
+                id="progress"
+                type="range"
+                min="0"
+                max="100"
+                step="0.1"
+                value="0"
+                aria-label="Music playback position">
+
+            <span id="duration">0:00</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- Audio -->
+
+    <audio
+        id="audio"
+        src="image/03.mp3"
+        preload="metadata"
+        loop>
+    </audio>
+
+    <audio
+        id="mix-music"
+        src="image/03.mp3"
+        preload="none"
+        loop>
+    </audio>
+
+    <audio
+        id="wind-sound"
+        src="image/3.1.wav"
+        preload="none"
+        loop>
+    </audio>
+
+    <audio
+        id="breath-sound"
+        src="image/3.2.wav"
+        preload="none"
+        loop>
+    </audio>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

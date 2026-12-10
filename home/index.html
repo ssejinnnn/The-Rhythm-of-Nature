@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rhythm of Nature — Human × Nature</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="header">
+        <a class="brand" href="../home/index.html">
+            HUMAN × NATURE
+        </a>
+
+        <nav class="top-nav">
+            <a href="../live/index.html">LIVE EXPERIENCE</a>
+            <a href="../shop/index.html">SHOP</a>
+        </nav>
+    </header>
+
+    <!-- Chapter navigation -->
+
+    <nav class="chapter-nav">
+
+        <a class="active" aria-current="page" href="../home/index.html">
+            <span class="chapter-name">INTRO</span>
+            <span class="chapter-number">00</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../01/index.html">
+            <span class="chapter-name">BREATHE</span>
+            <span class="chapter-number">01</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../02/index.html">
+            <span class="chapter-name">VIBRATE</span>
+            <span class="chapter-number">02</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../03/index.html">
+            <span class="chapter-name">PULSE</span>
+            <span class="chapter-number">03</span>
+            <span class="nav-line"></span>
+        </a>
+
+        <a href="../04/index.html">
+            <span class="chapter-name">GROW</span>
+            <span class="chapter-number">04</span>
+            <span class="nav-line"></span>
+        </a>
+
+    </nav>
+
+    <main>
+
+        <!-- Hero -->
+
+        <section class="hero" id="intro">
+
+            <video
+                class="background-video"
+                autoplay
+                loop
+                muted
+                playsinline
+                preload="auto">
+
+                <source src="image/intro.mp4" type="video/mp4">
+
+            </video>
+
+            <div class="video-overlay"></div>
+
+            <div class="hero-content">
+
+                <img
+                    class="main-logo"
+                    src="image/logo.webp"
+                    alt="The Rhythm of Nature">
+
+                <p class="hero-caption">
+                    WE INHABIT NATURE. NATURE INHABITS US.
+                </p>
+
+            </div>
+
+            <!-- Audio player -->
+
+            <div class="audio-player">
+
+                <audio id="audio" autoplay loop preload="metadata">
+                    <source src="image/00.mp4" type="audio/mp4">
+                </audio>
+
+                <div class="track-info">
+
+                    <p>00 INTRO</p>
+
+                    <span>
+                        Recordings from the Åland Islands (2022)
+                    </span>
+
+                </div>
+
+                <div class="audio-controls">
+
+                    <button id="play-btn" aria-label="Play audio">
+                        ▶
+                    </button>
+
+                    <span id="current-time">0:00</span>
+
+                    <input
+                        id="progress"
+                        type="range"
+                        min="0"
+                        max="100"
+                        value="0"
+                        aria-label="Audio progress">
+
+                    <span id="duration">3:14</span>
+
+                </div>
+
+            </div>
+
+            <a class="scroll-link" href="#about">
+                <span>SCROLL TO EXPLORE</span>
+                <span class="scroll-arrow">↓</span>
+            </a>
+
+        </section>
+
+        <!-- Introduction -->
+
+        <section class="about" id="about">
+
+            <div class="intro-content">
+
+                <span class="intro-index">00 INTRO</span>
+
+                <h1>HUMAN × NATURE</h1>
+
+                <h2>
+                    WE INHABIT NATURE.<br>
+                    NATURE INHABITS US.
+                </h2>
+
+                <div class="intro-description">
+
+                    <p>
+                        The Rhythm of Nature is an interactive audiovisual
+                        experience exploring the shared rhythms between
+                        the human body and the natural world through sound,
+                        imagery, and meditation.
+                    </p>
+
+                    <p>
+                        Across four chapters — Breathe, Vibrate, Pulse,
+                        and Grow — you are invited to create your own
+                        soundscapes by blending natural sounds with
+                        the sounds of the human body.
+                    </p>
+
+                    <p>
+                        Each chapter offers a different meditative
+                        interaction. Take a moment to slow down,
+                        become aware of your body's rhythms,
+                        and rediscover your connection to nature.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Chapter index -->
+
+        <section class="chapters" id="chapters">
+
+            <div class="section-label">
+                <span>THE CHAPTERS</span>
+                <span>01 — 04</span>
+            </div>
+
+            <div class="chapter-grid">
+
+                <!-- 01 Breathe -->
+
+                <a class="chapter-card" href="../01/index.html">
+
+                    <div class="chapter-media">
+
+                        <video loop muted playsinline preload="none">
+                            <source
+                                data-src="image/v1.1.mp4"
+                                type="video/mp4">
+                        </video>
+
+                    </div>
+
+                    <div class="chapter-info">
+
+                        <div>
+                            <h2>01 BREATHE</h2>
+                            <p>Human × Wind</p>
+                        </div>
+
+                        <span class="chapter-arrow">↗</span>
+
+                    </div>
+
+                </a>
+
+                <!-- 02 Vibrate -->
+
+                <a class="chapter-card" href="../02/index.html">
+
+                    <div class="chapter-media">
+
+                        <video loop muted playsinline preload="none">
+                            <source
+                                data-src="image/v2.1.mp4"
+                                type="video/mp4">
+                        </video>
+
+                    </div>
+
+                    <div class="chapter-info">
+
+                        <div>
+                            <h2>02 VIBRATE</h2>
+                            <p>Human × Insects</p>
+                        </div>
+
+                        <span class="chapter-arrow">↗</span>
+
+                    </div>
+
+                </a>
+
+                <!-- 03 Pulse -->
+
+                <a class="chapter-card" href="../03/index.html">
+
+                    <div class="chapter-media">
+
+                        <video loop muted playsinline preload="none">
+                            <source
+                                data-src="image/v3.1.mp4"
+                                type="video/mp4">
+                        </video>
+
+                    </div>
+
+                    <div class="chapter-info">
+
+                        <div>
+                            <h2>03 PULSE</h2>
+                            <p>Human × Water</p>
+                        </div>
+
+                        <span class="chapter-arrow">↗</span>
+
+                    </div>
+
+                </a>
+
+                <!-- 04 Grow -->
+
+                <a class="chapter-card" href="../04/index.html">
+
+                    <div class="chapter-media">
+
+                        <video loop muted playsinline preload="none">
+                            <source
+                                data-src="image/v4.1.mp4"
+                                type="video/mp4">
+                        </video>
+
+                    </div>
+
+                    <div class="chapter-info">
+
+                        <div>
+                            <h2>04 GROW</h2>
+                            <p>Human × Plants</p>
+                        </div>
+
+                        <span class="chapter-arrow">↗</span>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+
+        <footer>
+            <span>THE RHYTHM OF NATURE</span>
+            <span>DESIGNED BY SEJIN SONG © 2026</span>
+            <a href="#intro">BACK TO TOP</a>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
