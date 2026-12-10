@@ -1069,7 +1069,7 @@ html body.breathe-page .meditation-inner h2 {
     background-position: center;
     background-repeat: no-repeat;
 
-    opacity: 0.15;
+    opacity: 0.25;
     pointer-events: none;
     z-index: -1;
 }
